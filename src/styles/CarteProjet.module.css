@@ -1,0 +1,10 @@
+.carte {
+  border: 2px solid var(--accent);
+  padding: 1rem;
+  border-radius: 12px;
+  background: linear-gradient(to right, #ffe5b4, #fff);
+  transition: transform 0.3s ease;
+}
+.carte:hover {
+  transform: scale(1.05);
+}

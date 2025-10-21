@@ -1,0 +1,10 @@
+:root {
+  --bg: #fff8f0;
+  --text: #1a1a1a;
+  --accent: #e76f51;
+}
+[data-theme='dark'] {
+  --bg: #1a1a1a;
+  --text: #f4e2d8;
+  --accent: #f4a261;
+}
